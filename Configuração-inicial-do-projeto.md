@@ -69,9 +69,9 @@ Executar o projeto:<br>
 No console vai exibir o link, estará rodando na porta 8000.
 ![image](https://github.com/user-attachments/assets/f2ddcb64-9943-4d4f-911e-20dfeb974ea8)
 
-**# Fim**
+# **Fim**
 
-**# Opcional**
+# **Opcional**
 
 - Existe uma funcionalidade do django para que possamos utilizar um painel de admin, fica em `http://127.0.0.1:8000/admin`, para acessar é necessário criar um usuário pelo terminal:<br>
 `python manage.py createsuperuser`<br>
