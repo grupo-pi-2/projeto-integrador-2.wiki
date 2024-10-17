@@ -50,9 +50,9 @@ E segue o passo acima novamente
 
 **Problema 2**<br>
 Se você não souber a senha do usuário postgres, altere:<br>
-`sudo -u postgres psql`
-`ALTER USER postgres PASSWORD 'nova_senha';`
-`\q`
+`sudo -u postgres psql`<br>
+`ALTER USER postgres PASSWORD 'nova_senha';`<br>
+`\q`<br>
 
 E segue o passo acima novamente
 
@@ -73,8 +73,7 @@ No console vai exibir o link, estará rodando na porta 8000.
 
 # **Opcional**
 
-- Existe uma funcionalidade do django para que possamos utilizar um painel de admin, fica em `http://127.0.0.1:8000/admin`, para acessar é necessário criar um usuário pelo terminal:<br>
-`python manage.py createsuperuser`<br>
+- Existe uma funcionalidade do django para que possamos utilizar um painel de admin, fica em `http://127.0.0.1:8000/admin`, para acessar é necessário criar um usuário pelo terminal com o comando `python manage.py createsuperuser`.<br><br>
 ![image](https://github.com/user-attachments/assets/70949d9f-5154-4622-9f3e-021116d45280)
 ![image](https://github.com/user-attachments/assets/1df8bdc4-c98a-491c-b643-5e4d617155ee)
 
