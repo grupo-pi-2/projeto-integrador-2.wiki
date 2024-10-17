@@ -69,7 +69,7 @@ Executar o projeto:<br>
 No console vai exibir o link, estará rodando na porta 8000.
 ![image](https://github.com/user-attachments/assets/f2ddcb64-9943-4d4f-911e-20dfeb974ea8)
 
-# **Fim**
+<hr>
 
 # **Opcional**
 
