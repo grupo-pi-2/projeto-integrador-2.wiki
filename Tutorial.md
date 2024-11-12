@@ -27,11 +27,11 @@ def edit_profile(request):
     else:
         form = UserEditForm(instance=request.user)
     return render(request, 'edit_profile.html', {'form': form})
- ```   
+```   
     
- No templates/edit_profile.html, crie o formulário para o usuário editar seus dados:
+No templates/edit_profile.html, crie o formulário para o usuário editar seus dados:
 
- ```
+```
  <form method="post">
     {% csrf_token %}
     {{ form.as_p }}
